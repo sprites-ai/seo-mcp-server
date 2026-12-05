@@ -1,0 +1,11 @@
+{
+  "name": "seo-mcp-server",
+  "version": "1.1.0",
+  "description": "SEO for AI agents: keyword research, posts written into your CMS, page edits with approval.",
+  "mcpServers": {
+    "sprites": {
+      "httpUrl": "https://mcp.sprites.ai/mcp",
+      "timeout": 600000
+    }
+  }
+}
