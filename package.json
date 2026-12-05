@@ -1,0 +1,31 @@
+{
+  "name": "seo-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "SEO for AI agents: keyword research, posts written into your CMS, page edits with approval.",
+  "homepage": "https://www.sprites.ai/mcp/seo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/seo-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "seo-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}
