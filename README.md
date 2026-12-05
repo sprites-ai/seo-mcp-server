@@ -1,5 +1,7 @@
 # SEO MCP Server
 
+[![sprites-ai/seo-mcp-server MCP server](https://glama.ai/mcp/servers/sprites-ai/seo-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sprites-ai/seo-mcp-server)
+
 The Sprites MCP server connects Search Console and your CMS to any MCP client. This is the difference between an agent that drafts an article in the chat and one that researches the keyword, writes the post in your site's voice, links it internally and puts it in your CMS as a draft for approval.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![MCP: remote](https://img.shields.io/badge/MCP-remote-6E56CF) ![Transport: streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-informational) ![Auth: OAuth](https://img.shields.io/badge/auth-OAuth-success) ![Hosted by Sprites](https://img.shields.io/badge/hosted%20by-Sprites-111111)
@@ -68,6 +70,10 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 **Claude Desktop bundle.** Download `seo-mcp-server-1.1.0.mcpb` from the
 [latest release](https://github.com/sprites-ai/seo-mcp-server/releases/latest) and double-click it to install.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/servers/sprites-ai/seo-mcp-server) shows every tool and its quality score, and lets you call the server from the browser in Glama's MCP Inspector before you install anything.
 
 ## Setup by client
 
